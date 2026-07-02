@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book Appointment – SmileCare Dental</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet" />
+
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="new.css" />
+</head>
+<body>
+
+    <!-- ============================================================
+    HEADER (minimal)
+    ============================================================ -->
+    <header class="site-header" id="siteHeader" role="banner">
+        <div class="container header-container">
+            <a href="index.html" class="logo" aria-label="SmileCare Home">
+                <i class="fas fa-tooth logo-icon"></i>
+                <span class="logo-text">Smile<span>Care</span></span>
+            </a>
+            <div class="header-actions">
+                <a href="index.html" class="btn btn-outline btn-sm">
+                    <i class="fas fa-arrow-left"></i> Back to Home
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ============================================================
+    BOOKING FORM
+    ============================================================ -->
+    <section class="booking-page" id="bookingPage">
+        <div class="container">
+            <div class="booking-wrapper">
+                <div class="booking-header">
+                    <h1>Book an <span>Appointment</span></h1>
+                    <p>Fill in the details below and we'll confirm your slot within 24 hours.</p>
+                </div>
+
+                <form class="booking-form" id="bookingForm" novalidate>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="bookName">Full Name *</label>
+                            <input type="text" id="bookName" placeholder="John Doe" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="bookEmail">Email Address *</label>
+                            <input type="email" id="bookEmail" placeholder="john@example.com" required />
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="bookPhone">Phone Number *</label>
+                            <input type="tel" id="bookPhone" placeholder="+254 700 000 000" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="bookDate">Preferred Date *</label>
+                            <input type="date" id="bookDate" required />
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="bookTime">Preferred Time *</label>
+                            <select id="bookTime" required>
+                                <option value="">Select time</option>
+                                <option value="08:00">08:00 AM</option>
+                                <option value="09:00">09:00 AM</option>
+                                <option value="10:00">10:00 AM</option>
+                                <option value="11:00">11:00 AM</option>
+                                <option value="12:00">12:00 PM</option>
+                                <option value="13:00">01:00 PM</option>
+                                <option value="14:00">02:00 PM</option>
+                                <option value="15:00">03:00 PM</option>
+                                <option value="16:00">04:00 PM</option>
+                                <option value="17:00">05:00 PM</option>
+                                <option value="18:00">06:00 PM</option>
+                                <option value="19:00">07:00 PM</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="bookService">Service *</label>
+                            <select id="bookService" required>
+                                <option value="">Select service</option>
+                                <option value="general">General Dentistry</option>
+                                <option value="cleaning">Teeth Cleaning</option>
+                                <option value="root-canal">Root Canal Treatment</option>
+                                <option value="implants">Dental Implants</option>
+                                <option value="braces">Braces & Orthodontics</option>
+                                <option value="whitening">Teeth Whitening</option>
+                                <option value="pediatric">Pediatric Dentistry</option>
+                                <option value="cosmetic">Cosmetic Dentistry</option>
+                                <option value="emergency">Emergency Dental Care</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="bookDentist">Preferred Dentist (optional)</label>
+                        <select id="bookDentist">
+                            <option value="">Any</option>
+                            <option value="sarah">Dr. Sarah Johnson</option>
+                            <option value="michael">Dr. Michael Chen</option>
+                            <option value="emily">Dr. Emily Rodriguez</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="bookMessage">Additional Notes</label>
+                        <textarea id="bookMessage" rows="4" placeholder="Any special requests or concerns..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-lg">Request Appointment <i class="fas fa-calendar-check"></i></button>
+                </form>
+            </div>
+        </div>
+    </section>
+     <!-- ============================================================
+    FLOATING ACTION BUTTONS
+    ============================================================ -->
+    <div class="floating-buttons">
+        <!-- Call Now – pulsating/blinking -->
+        <a href="tel:+254737467020" class="float-btn float-call" aria-label="Call us now">
+            <i class="fas fa-phone-alt"></i>
+            <span class="float-tooltip">Call Now</span>
+        </a>
+
+    </div>
+
+
+
+    <!-- ============================================================
+    FOOTER (simplified)
+    ============================================================ -->
+    <footer class="site-footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-bottom" style="border-top: none; padding-top: 0;">
+                <p>&copy; 2026 <strong>SmileCare</strong> Dental Hospital. All rights reserved.</p>
+                <p><a href="index.html">Back to Home</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="new.js"></script>
+</body>
+</html>
